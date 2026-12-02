@@ -26,7 +26,7 @@ Word count (excluding title page, tables, figures, references and appendices)
 | 4\. Ethical theories | \[name\] | 800 |  | Not started |
 | 5\. Critical reflection | \[Jiang Yuze\] | 400 |  | Not started |
 | 6\. Recommendations | \[name\] | 400 |  | Not started |
-| References and appendices | \[name\] | not counted |  | Not started |
+| References and appendices | \[Jiang Yuze, Tooba\] | not counted |  | Not started |
 | Final edit (one voice, word count) | \[name\] | not counted |  | Not started |
 
 **Internal deadlines:**  
