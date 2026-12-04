@@ -186,7 +186,11 @@ We stopped before payment, so we cannot say whether vendors contact buyers befor
 
 ### **Appendix D: Changes to ReMeal's documents since Part 1**
 
-*Re-check the Terms, Privacy Policy and Play data-safety label, and record any differences with dates.*
+We compared the points recorded in Part 1 with the public documents available on 4 December 2026. The Terms and Privacy Notice still carried the revision dates recorded on 27 October. Without complete dated copies of both versions, we could compare the provisions we had cited but could not rule out edits elsewhere.
+Terms and Conditions (ReMeal, 2024a). The page still gives 21 May 2024 as its revision date. Section 5.3 directs buyers with dietary restrictions to the vendor, and §§5.7–5.8 tie the right to cancel and obtain a refund to whether the vendor has accepted the order. On rereading §7.2.2, we found that the exclusion for unreasonable pickup delays applies when the buyer caused the delay. Section 6.10 also addresses payment disputes, and the seller guide describes refunds after completion (ReMeal, n.d.-d). Our earlier account overstated how widely the exclusion applied.
+Privacy Notice (ReMeal, 2024b). The notice still gives 9 June 2024 as its revision date. Sections 1 and 3 describe possible collection and disclosure, including allergy information volunteered to customer care. Section 7 describes protective measures without specifying how each transmission is secured. A separate provision in the Terms (§2.2) explains that users can request account deletion by email, even though no deletion control appeared in E07.
+Google Play Data safety (ReMeal, n.d.-e). The Malaysian listing showed an app update on 1 December 2026. Its developer declaration still read “Data isn’t encrypted” and said users could request deletion. The app-update date does not date a change to the declaration. This web check neither verifies network traffic nor supplies the missing Android screenshot E17.
+We found no confirmed change to the provisions compared. The refund and deletion details change our interpretation of the earlier evidence. We cannot date them as new policies.
 
 ### **Appendix E: Mystery Bags category audit**
 
