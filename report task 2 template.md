@@ -169,14 +169,24 @@ We stopped before payment, so we cannot say whether vendors contact buyers befor
 
 ### **Appendix B: App review coding**
 
-*Method (how many reviews, from which stores, date range), the coding themes, a count per theme, and how two coders checked consistency on the same 20 reviews.*
+On 4 December 2026, the Malaysian Google Play listing returned 22 written reviews dated 29 May 2024 to 19 September 2026. Apple’s Malaysian review feed returned 12, dated 18 February 2025 to 1 September 2026 (ReMeal, n.d.-e, n.d.-f). Both searches used the consumer app and newest-first ordering. All 34 comments returned were included, including brief comments and those in Malay. Star ratings without text were excluded. Storefronts can return different selections, so these figures describe the comments retrieved, not all ReMeal users.
+The table gives a provisional, AI-assisted classification. Each comment counts once, under its main concern or reason for praise. When a comment covered several topics, the title or the problem the reviewer wanted fixed guided the choice. A complaint that a meal was expensive counted under value for money unless the reviewer also questioned the advertised comparison price. G and A identify anonymised Google Play and App Store records, respectively.
+Limited choice or delivery was the main concern in 13 comments. One reviewer questioned the comparison prices, a concern examined in Appendix C. No comment focused mainly on food safety, although one mentioned shelf life. The support example describes a successful intervention at pickup and says nothing about refund outcomes.
+Two independent coders have not yet checked these classifications. The proposed check uses the same 20 comments for both coders, 13 from Google Play and seven from Apple. Each coder assigns one theme without seeing the other’s answers or the provisional codes. Agreement is the number of matching pairs divided by 20, recorded before discussing disagreements. No agreement score is claimed.
+
 
 | Theme | Google Play count | App Store count | Example (paraphrased, anonymised) |
 | ----- | ----- | ----- | ----- |
-| Price honesty |  |  |  |
-| Food quality or safety |  |  |  |
-| Refunds and support |  |  |  |
-| App bugs |  |  |  |
+| Price honesty | 1 | 0 | G01 questioned whether prices rose before a discount. |
+| Food quality or safety | 0 | 0 | A07 mentioned shelf life but focused on price. |
+| Refunds and support | 0 | 1 | A01 described support finding another entrance for pickup. |
+| App Bugs | 2 | 0 | G10 reported that the app rejected a matching address and location. |
+| Vendor or delivery availability | 12 | 1 | G05 could find only one seller nearby. |
+| Value for money | 4 | 6 | A03 welcomed a buffet deal. G14 felt the trip outweighed the saving. |
+| Waste reduction | 0 | 3 | A06 questioned how ordinary food offers prevented waste. |
+| Ease of use | 1 | 1 | G08 found pickup coordination confusing. A05 found ordering easy. |
+| General praise | 2 | 0 | G18 praised the app without giving a reason. |
+| Total | 22 | 12 | 34 written reviews |
 
 ### **Appendix C: Price check**
 
