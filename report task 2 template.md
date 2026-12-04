@@ -188,3 +188,11 @@ We stopped before payment, so we cannot say whether vendors contact buyers befor
 
 *Re-check the Terms, Privacy Policy and Play data-safety label, and record any differences with dates.*
 
+### **Appendix E: Mystery Bags category audit**
+
+On 16 November 2026, between 14:22 and 14:23, the tester recorded 38 identifiable entries in the Mystery Bags list (E18–E24). One partly visible entry was excluded because its outlet and price were cut off. The sample covers 10 brands and 22 outlet labels. Only 13 entries were available to order. We retained the 22 sold-out entries and three from closed outlets because buyers could still see their descriptions.
+None of the 38 entries showed explicit allergen information or halal status in the list view. Ten gave examples of possible contents, 18 named a type or quantity of food and 10 gave no indication of what was inside. All 10 in that last group belonged to Gula Cakery, so the same wording across outlets accounts for much of the pattern. With 22 descriptions truncated, we cannot extend these findings to every product detail page or infer the food’s halal status.
+The six checkout examples cover five products from the Mystery Bags category and Buffet in a Box. E15 and E25 show the same product on different days. We counted it once. All six had replacement preselected, but the walkthrough ended before payment.
+
+
+
