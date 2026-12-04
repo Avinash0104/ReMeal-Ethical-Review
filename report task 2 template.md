@@ -180,9 +180,15 @@ We stopped before payment, so we cannot say whether vendors contact buyers befor
 
 ### **Appendix C: Price check**
 
-| Listing | Vendor | ReMeal "original" price (RM) | Actual menu price (RM) | Difference |
+On 4 December 2026, we compared four boxes listed for collection at Miss Shortcakes on Jalan Ampang (ReMeal, n.d.-g) with the bakery’s online catalogue (Miss Shortcakes, n.d.). We matched the number of cupcakes and the range, regular or premium. We excluded buffet tickets and Mystery Bags, as we wanted to compare a known quantity of food. All prices are in RM. The last column shows how much ReMeal’s crossed-out price exceeded the bakery’s price.
+All four offers were below the bakery’s listed prices, though the saving was smaller than the advertised 30%. For four premium cupcakes, the RM37.80 offer was 30% below ReMeal’s RM54.00 reference price but only 25.9% below the bakery’s RM51.00. 
+
+| Cupcakes per Box | Remeal Original Price | Remeal Offer | Bakery Price | Difference |
 | ----- | ----- | ----- | ----- | ----- |
-|  |  |  |  |  |
+| 4 regular | 45.00 | 31.50 | 43.00 | +2.00 |
+| 12 regular| 133.00 | 93.10 | 132.00 | +1.00 |
+| 4 premium | 54.00 | 37.80 | 51.00 | +3.00 |
+| 6 premium | 80.00 | 56.00 | 77.00 | +3.00 |
 
 ### **Appendix D: Changes to ReMeal's documents since Part 1**
 
