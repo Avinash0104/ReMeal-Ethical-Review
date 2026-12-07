@@ -1,6 +1,6 @@
 # Presentation
 
-Materials for the COMP3041 Part 2 group presentation on the ethical review of the ReMeal app (Group I).
+Part 2 group presentation on the ethical review of the ReMeal app (Group I).
 
 **Format:** 20-minute presentation followed by 20-minute Q&A. All group members must attend. Date and time are on Moodle.
 
@@ -8,7 +8,7 @@ Materials for the COMP3041 Part 2 group presentation on the ethical review of th
 
 | File | What it is |
 |---|---|
-| `qa-evidence-guide.md` | Likely examiner questions, short answers, and the evidence ID (E##) to open for each |
+| `qa-evidence-guide.md` | explanation for the work done on the research |
 | `slides/` | Presentation slides *(add link or file)* |
 
 ## How to use the Q&A guide
