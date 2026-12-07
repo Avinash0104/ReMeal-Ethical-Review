@@ -9,10 +9,6 @@ The ACM/IEEE Software Engineering Code of Ethics provides professional principle
 
 ### **4.2 Utilitarian analysis**
 
-*Weigh the outcomes using our evidence: food rescued and money saved against allergic-reaction risk, food discarded at home (Zhang et al.; Yang and Yu, 2025), and what the coded reviews show.*
-A major branch of Consequentialism. The morality of an action is determined solely by its outcomes or consequences; max net utility
-\[Write here\]
-
 Utilitarianism is a major branch of Consequentialism, judges an action by its consequences, favouring the option that produces the greatest good for the greatest number. The benefits are obvious: food is rescued, consumers pay less and vendors recover costs. A merchant using another similar Mystery Bag food platform said that it helps them pass savings to customers through rebates (CNA, 2025). These benefits support retaining the model if more surplus food is consumed. 
 
 However, bags sold do not necessarily equal food saved. Zhang et al. (n.d) reported that consumers may throw away items in surprise bags they dislike, while Yang and Yu (2025) identified risks of overproduction and reduced full-price sales. A Fox News (2024) reported a vegetarian buyer discarding every meat item in her surprise bag, illustrating how waste may be transferred from a vendor’s kitchen to a customer’s home. Missing allergen information also creates potential health risks as undeclared allergens can cause severe reactions (Michelsen-Huisman et. al. , 2018). 
@@ -20,10 +16,6 @@ However, bags sold do not necessarily equal food saved. Zhang et al. (n.d) repor
 From a utilitarian perspective, Mystery Bags are justified only when their overall benefits outweigh the potential harm. ReMeal should therefore evaluate actual food consumption rather than simply counting bags sold as food saved (E07).
 
 ### **4.3 Deontological analysis**
-
-*Apply duty and informed consent to the same dilemma: can a buyer consent to a bag they can't see? Apply the universalisability test to ReMeal's rule.*
-The morality of an action is based on whether it follows a set of rules or duties
-\[Write here\]
 
 Deontology judges an action by whether it fulfils moral duties rather than its consequences. ReMeal takes payment as the vendor’s agent (Terms §1.1) has a moral duty to provide sufficient information to protect consumers’ health and support informed decisions. Agreeing to receive unexpected food from the Mystery bag does not mean customers have knowingly accepted undisclosed allergen risks. As a food platform earning revenue from every sale, ReMeal should take reasonable steps to prevent avoidable risks. Although Term §5.3 disclaims that the platform is not obligated to provide allergen information, it cannot remove its responsibility to communicate potential risks clearly at the purchase point, particularly for consumers who with allergies or religious dietary requirements.
 
@@ -40,11 +32,7 @@ Kant’s universalisability test further questions this practice. If every food 
 | Where they agree | Vendors recover the cost of surplus, consumers purchase food at a lower price and food is rescued. | Consumers have consent that they may receive unexpected food from Mystery bags. |
 | Where they disagree | Potential overproduction and severe allergic reactions to the consumer. | Consumers’ consent of potential allergic or halal information is not protected as a customer. |
 
-\[Write here: what the comparison reveals that neither theory shows alone. This is what the top grade band calls "adds insight".\]
-
 Utilitarianism ensures environmental benefits and minimizes customer loss, whereas Deontology emphasises the moral responsibility of a food platform to safeguard consumer health. Both ethical theories complement each other by promoting stakeholder welfare while reducing potential environmental harm. Justifying the Mystery bag model does not mean that ReMeal should abandon it. Instead, operating the model within clear ethical boundaries can help ReMeal maintain its fundamental goal of reducing food waste in a more comprehensive way.
-
-*Optional: a short virtue-ethics view (what would a responsible food platform do?) if the word count allows.*
 
 Reference:
 an interview about Yindii (similar app) https://www.channelnewsasia.com/singapore/food-mystery-boxes-surprise-bags-gain-popularity-tackle-waste-5290316 , a merchant said can use this platform to give to the customers in the form of rebates and stuff (should put to utilitarian)
