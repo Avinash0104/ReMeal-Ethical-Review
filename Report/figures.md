@@ -15,25 +15,25 @@ Figures built from our evidence screenshots. Each figure pairs two screenshots a
 ## Preview
 
 **Figure 1: Mystery Bags list view**
-![E19](../../evidence/screenshots/E19_mystery-bags-list-2-gula_2026-11-16.png) ![E18](../../evidence/screenshots/E18_mystery-bags-list-1-hogan_2026-11-16.png)
+![E19](../evidence/screenshots/E19_mystery-bags-list-2-gula_2026-11-16.png) ![E18](../evidence/screenshots/E18_mystery-bags-list-1-hogan_2026-11-16.png)
 
 **Figure 2: Substitution preselected at checkout**
-![E15](../../evidence/screenshots/E15_checkout-default-substitution_2026-11-14.png) ![E26](../../evidence/screenshots/E26_checkout-mystery-bag-default-substitution_2026-11-16.png)
+![E15](../evidence/screenshots/E15_checkout-default-substitution_2026-11-14.png) ![E26](../evidence/screenshots/E26_checkout-mystery-bag-default-substitution_2026-11-16.png)
 
 **Figure 3: Consent and checkout information**
-![E03](../../evidence/screenshots/E03_signin-screen-consent-text_2026-11-14.png) ![E16](../../evidence/screenshots/E16_checkout-no-refund-or-allergen-info_2026-11-14.png)
+![E03](../evidence/screenshots/E03_signin-screen-consent-text_2026-11-14.png) ![E16](../evidence/screenshots/E16_checkout-no-refund-or-allergen-info_2026-11-14.png)
 
 **Figure 4: Conflicting collection information**
-![E12](evidence/screenshots/E12_listing-buffet-box-no-allergens_2026-11-14.png) ![E25](../../evidence/screenshots/E25_checkout-buffet-no-collection-times_2026-11-16.png)
+![E12](../evidence/screenshots/E12_listing-buffet-box-no-allergens_2026-11-14.png) ![E25](../evidence/screenshots/E25_checkout-buffet-no-collection-times_2026-11-16.png)
 
 **Figure 5: Food-quality information in listings**
-![E13](../../evidence/screenshots/E13_listing-buffet-box-full-description_2026-11-14.png) ![E21](../../evidence/screenshots/E21_mystery-bags-list-4-dorsett-forus_2026-11-16.png)
+![E13](../evidence/screenshots/E13_listing-buffet-box-full-description_2026-11-14.png) ![E21](../evidence/screenshots/E21_mystery-bags-list-4-dorsett-forus_2026-11-16.png)
 
 **Figure 6: Privacy label and Account page**
-![E02](../../evidence/screenshots/E02_appstore-app-privacy-label_2026-11-14.png) ![E07](../../evidence/screenshots/E07_account-page-no-delete-option_2026-11-14.png)
+![E02](../evidence/screenshots/E02_appstore-app-privacy-label_2026-11-14.png) ![E07](../evidence/screenshots/E07_account-page-no-delete-option_2026-11-14.png)
 
 **Figure 7: Privacy Policy collection and disclosure**
-![E08](../../evidence/screenshots/E08_privacy-policy-s1-data-collected_2026-11-14.png) ![E11](../../evidence/screenshots/E11_privacy-policy-s3-disclosure_2026-11-14.png)
+![E08](../evidence/screenshots/E08_privacy-policy-s1-data-collected_2026-11-14.png) ![E11](../evidence/screenshots/E11_privacy-policy-s3-disclosure_2026-11-14.png)
 
 ## Privacy
 Personal details were blurred before use. In Figure 6, the tester's name and initials on the Account page (E07) are blurred.
