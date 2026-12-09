@@ -1,4 +1,4 @@
-Individual Reflection
+Individual Reflection： Eunice
 
 For part 1, I reviewed both the original English and my native language versions of the SE Code on the official website to avoid misinterpretation. This helped me better understand the responsibilities outlined in each clause and apply them appropriately to issues concerning specific terms or functionalities.
 
