@@ -24,7 +24,7 @@ Figures built from our evidence screenshots. Each figure pairs two screenshots a
 ![E03](../../evidence/screenshots/E03_signin-screen-consent-text_2026-11-14.png) ![E16](../../evidence/screenshots/E16_checkout-no-refund-or-allergen-info_2026-11-14.png)
 
 **Figure 4: Conflicting collection information**
-![E12](../../evidence/screenshots/E12_listing-buffet-box-no-allergens_2026-11-14.png) ![E25](../../evidence/screenshots/E25_checkout-buffet-no-collection-times_2026-11-16.png)
+![E12](evidence/screenshots/E12_listing-buffet-box-no-allergens_2026-11-14.png) ![E25](../../evidence/screenshots/E25_checkout-buffet-no-collection-times_2026-11-16.png)
 
 **Figure 5: Food-quality information in listings**
 ![E13](../../evidence/screenshots/E13_listing-buffet-box-full-description_2026-11-14.png) ![E21](../../evidence/screenshots/E21_mystery-bags-list-4-dorsett-forus_2026-11-16.png)
