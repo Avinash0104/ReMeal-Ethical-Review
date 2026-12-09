@@ -1,6 +1,5 @@
-# 
-
-**ReMeal Ethical Review** 
+# ReMeal Ethical Review** 
+#
 
 **Part 2 Report** 
 
@@ -123,7 +122,7 @@ Among indirect stakeholders, full-price customers and competing shops may lose o
 
 Overall, buyers, especially those with dietary restrictions, carry the most risk, while ReMeal and its vendors gain the most. The main impact lies in the safety and fair treatment of buyers.
 
-# **3\. Analysis of Ethical Issues Using the SE Code** {#3.-analysis-of-ethical-issues-using-the-se-code}
+# **3\. Analysis of Ethical Issues Using the SE Code** 
 
 This section evaluates ReMeal against the Software Engineering Code of Ethics and Professional Practice (ACM/IEEE-CS, 1999), using evidence collected on 14 and 16 November 2026 and documents checked on 4 December 2026 (Appendices A–E). Each issue follows a Claim, Evidence, Reasoning, Counterpoint structure. Table 2 summarises our verdict for each clause.
 
